@@ -1,3 +1,4 @@
+```
 Phase 1: 기본 접속 및 세션 제어 (Foundations)
 1. GNS3 실습 환경 구성 (Lab Topology)
 파이썬 스크립트를 실행하는 PC(호스트)와 GNS3 내부의 가상 라우터를 연결하는 것이 핵심입니다.
@@ -12,7 +13,7 @@ Cisco IOSv Router (R1): 실습 대상 장비입니다.
 ⚙️ R1 기본 설정 (SSH 활성화)
 라우터에서 파이썬 접속을 허용하기 위해 최소한의 설정을 입력해야 합니다.
 
-Plaintext
+Code snippet
 ! 기본 호스트네임 및 도메인 설정 (SSH 키 생성을 위해 필요)
 conf t
 hostname R1
@@ -44,7 +45,6 @@ write memory
 
 Bash
 # 터미널 또는 명령 프롬프트에서 진행
-
 # 1. 가상환경 생성
 python -m venv venv
 
@@ -143,3 +143,4 @@ Dictionary 활용: 장치 정보를 딕셔너리로 관리하고 ** 언패킹을
 Context Manager (with 문): with 문을 사용하여 작업 완료 후, 혹은 예외 발생 시에도 SSH 세션이 안전하게 자동 종료되도록 유도합니다. 이는 네트워크 장비의 리소스 관리에 필수적입니다.
 
 메서드 이해: find_prompt()로 세션 상태를 확인하고, send_command()로 데이터를 요청하며, .enable()로 권한을 상승시키는 기본적인 상호작용 흐름을 이해합니다.
+```
